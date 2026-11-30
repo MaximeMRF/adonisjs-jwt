@@ -43,11 +43,11 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "@adonisjs/assembler": "^8.6.0",
+    "@adonisjs/assembler": "^8.6.2",
     "@adonisjs/auth": "^10.1.1",
-    "@adonisjs/core": "^7.7.0",
+    "@adonisjs/core": "^7.7.2",
     "@adonisjs/eslint-config": "^3.1.0",
-    "@adonisjs/lucid": "^22.5.0",
+    "@adonisjs/lucid": "^22.5.1",
     "@adonisjs/prettier-config": "^1.5.0",
     "@adonisjs/tsconfig": "^2.0.0",
     "@japa/assert": "^4.2.0",
