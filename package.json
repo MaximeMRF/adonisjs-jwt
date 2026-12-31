@@ -45,9 +45,9 @@
   "devDependencies": {
     "@adonisjs/assembler": "^8.6.2",
     "@adonisjs/auth": "^10.1.1",
-    "@adonisjs/core": "^7.7.2",
+    "@adonisjs/core": "^7.7.3",
     "@adonisjs/eslint-config": "^3.1.0",
-    "@adonisjs/lucid": "^22.5.1",
+    "@adonisjs/lucid": "^22.7.0",
     "@adonisjs/prettier-config": "^1.5.0",
     "@adonisjs/tsconfig": "^2.0.0",
     "@japa/assert": "^4.2.0",
@@ -64,12 +64,12 @@
     "luxon": "^3.7.2",
     "nock": "^14.0.17",
     "np": "^11.2.2",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "sqlite3": "^6.0.1",
     "timekeeper": "^2.3.1",
     "typescript": "~6.0.3",
     "vitepress": "^1.6.4",
-    "vitepress-plugin-llms": "1.15.0",
+    "vitepress-plugin-llms": "1.16.0",
     "youch": "^4.1.1"
   },
   "dependencies": {
